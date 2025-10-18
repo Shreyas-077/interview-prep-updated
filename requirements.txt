@@ -1,0 +1,33 @@
+streamlit
+numpy
+pandas
+matplotlib
+plotly
+pdfplumber
+scikit-learn
+python-dotenv
+pdfminer.six
+jinja2
+pdfkit
+reportlab
+PyPDF2
+PyMuPDF
+Pillow
+pyperclip
+keyboard
+scipy
+
+# Code Editor Requirements
+pygments
+jedi
+python-language-server
+docker
+pylint
+black
+
+# Additional Dependencies
+python-multipart
+requests
+
+
+google-generativeai
